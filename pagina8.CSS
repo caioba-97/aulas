@@ -1,0 +1,26 @@
+.mensagem{
+    font-family: 'Comic Sans MS';
+    font-size: 22px;
+    text-align: center;
+}
+
+#msg1{
+    color: red;
+}
+
+#msg2{
+    color: blue;
+    text-decoration: underline;
+}
+
+.figura{
+    width: 200px;
+    height: 150px;
+    border-radius: 50px;
+    transition: 0.3s;
+}
+
+.figura:hover{
+    opacity: 1;
+    scale: 1.1;
+}

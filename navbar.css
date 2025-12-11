@@ -1,0 +1,38 @@
+body{
+    margin: 0px;
+    font-family: 'Comic Sans MS';
+}
+
+nav{
+    background-color: dodgerblue;
+    color: white;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+nav img{
+    height: 30px;
+}
+
+nav a{
+    color: dodgerblue;
+    background-color: white;
+    text-decoration: none;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+nav a:hover{
+    background-color: firebrick;
+    color: white;
+}
+
+nav input{
+    border-radius: 20px;
+    border: none;
+    width: 150px;
+    padding: 8px;
+}

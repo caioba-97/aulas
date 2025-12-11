@@ -1,0 +1,19 @@
+img {
+    width: 200px;
+    border-radius: 20px;
+}
+
+.serie {
+    border-radius: 20px;
+    background-color: lightgray;
+    display: flex ;
+    align-items: center;
+    padding: 50px;
+    gap: 20px;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
